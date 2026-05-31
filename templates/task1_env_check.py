@@ -31,8 +31,8 @@ student_name = "何启畅"
 print(f"学号: {student_id}")
 print(f"姓名: {student_name}")
 
-# 5. 计算 1 + 2 + ... + 100
-# 提示：可以用 sum(range(1, 101))
-total = sum(range(1, 101))  # TODO: 尝试用循环实现，而不是直接调用 sum
-print(f"1+2+...+100 = {total}")
+# 5. 计算 1 + 2 + ... + 200
+# 提示：可以用 sum(range(1, 201))
+total = sum(range(1, 201))  # TODO: 尝试用循环实现，而不是直接调用 sum
+print(f"1+2+...+200 = {total}")
 #test1
