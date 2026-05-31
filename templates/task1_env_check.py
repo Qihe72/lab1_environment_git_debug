@@ -26,8 +26,8 @@ except ImportError:
 print(f"requests 库已安装: {requests_installed}")
 
 # 4. 输出学号和姓名（把下面的 XXX 替换成你的信息）
-student_id = "XXXXXXXXXX"
-student_name = "XXX"
+student_id = "2025270057"
+student_name = "何启畅"
 print(f"学号: {student_id}")
 print(f"姓名: {student_name}")
 
