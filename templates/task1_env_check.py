@@ -35,4 +35,4 @@ print(f"姓名: {student_name}")
 # 提示：可以用 sum(range(1, 101))
 total = sum(range(1, 101))  # TODO: 尝试用循环实现，而不是直接调用 sum
 print(f"1+2+...+100 = {total}")
-#test
+#test1
